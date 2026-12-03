@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Configurable YOLOv9-c training wrapper for corneal bacterial detection.
 
-Both Experiment 1 (Table 6, image-level split) and Experiment 2 (Table 6,
+Both Experiment 1 (Table 5, image-level split) and Experiment 2 (Table 6,
 patient-level split) train on 640x640 upsampled tiles using `train_dual.py`.
 All dataset, model, hyperparameter, and checkpoint paths are configurable via
 command-line flags.
