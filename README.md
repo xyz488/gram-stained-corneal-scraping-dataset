@@ -59,8 +59,9 @@
 ---
 
 
-
+For the exact training (100 epochs), validation, test, and sample-inference commands for Tables 5 and 6 (including passing weights/best.pt produced by a fresh training run), see Training and evaluation commands.md.
 ## Clinical Scope and Out-of-Distribution Warning
+---
 
 > **Important:** Models trained solely on this three-class bacterial dataset (`G-B`, `G+B`, `G+C`) include neither non-bacterial pathogen classes, an abstain/out-of-distribution option, nor bacteria-free negative training tiles. Any detection exceeding the confidence threshold can only be assigned one of the three bacterial labels; consequently, non-bacterial structures—such as fungal hyphae, *Acanthamoeba* cysts, or staining/cellular artifacts in bacteria-free fields—may trigger false-positive bacterial predictions. **Models trained on this dataset must not be used as a bacterial versus fungal discriminator or to rule out non-bacterial keratitis**, especially in primary hospitals and regions where filamentous fungal keratitis is prevalent. All outputs must be interpreted by qualified clinicians alongside clinical findings and standard microbiological examinations (culture, KOH wet mount, and *in vivo* confocal microscopy).
 
