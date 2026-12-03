@@ -1,11 +1,5 @@
 # Gram-Stained Corneal Scraping Bacterial Detection (YOLOv9-c Baseline)
 
-Reproducible training, evaluation, and sample-inference code for the **Gram-stained corneal scraping microscopy bacterial detection dataset** collected at **Tianjin Medical University Eye Hospital** (Tianjin, China).
-
-This repository accompanies the manuscript and the public Figshare dataset release, reproducing the YOLOv9-c baseline experiments reported in **Tables 5 and 6** (formerly Tables 4 and 5 prior to adding the annotation-consistency table).
-
----
-
 ## Data Source and Dataset Summary
 
 - **Clinical source:** Tianjin Medical University Eye Hospital (de-identified with release-specific pseudonyms `P0001`–`P0070`).
@@ -78,4 +72,3 @@ All 763 original `2,736 × 1,824` images were partitioned using a **`320 × 320`
 ## License and Acknowledgments
 
 - Built upon the official [YOLOv9](https://github.com/WongKinYiu/yolov9) codebase (GPL-3.0; see `LICENSE.md`).
-- Clinical data collection and expert microbiological annotation were conducted at **Tianjin Medical University Eye Hospital**.
