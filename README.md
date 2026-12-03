@@ -10,9 +10,6 @@
   - `G+C` (Gram-positive cocci): 10,170 boxes (YOLO ID `2` / COCO ID `3`)
 - **Tiled dataset:** 15,372 non-empty `640 × 640` tiles (31,584 tile-level box instances).
 
-### Tiling Specification
-All 763 original `2,736 × 1,824` images were partitioned using a **`320 × 320` source crop**, a **`224`-pixel stride** (96-pixel / 30% overlap), and **edge clamping** without zero-padding (clamping the final column to `x0 = 2,416` px and final row to `y0 = 1,504` px), forming a `12 × 8` zero-based grid (`c = 0–11`, `r = 0–7`). Only bounding boxes **fully contained** within each crop were retained (partially truncated boxes were excluded rather than clipped), and crops containing no fully contained annotation were omitted (0 empty tiles), explaining why some `_c{col}_r{row}` indices are absent from the released filenames (e.g., `GPC029_c5_r2.jpg`). Each retained `320 × 320` crop was upsampled 2× to **`640 × 640` pixels** to prevent numerical instability (NaN losses) caused by extremely small cocci in native `640 × 640` crops.
-
 ---
 
 ## Input Image Mode (Tiles vs. Full Images)
