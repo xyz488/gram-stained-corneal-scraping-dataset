@@ -1,0 +1,36 @@
+# YOLOv9-c hyperparameters for Gram-stained corneal scraping bacterial detection
+lr0: 0.001
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+box: 5.0
+cls: 0.5
+cls_pw: 1.0
+obj: 0.7
+obj_pw: 1.0
+dfl: 1.5
+iou_t: 0.15
+anchor_t: 5.0
+fl_gamma: 0.0
+
+# Color augmentation (conservative to preserve Gram-stain hue/saturation cues)
+hsv_h: 0.005
+hsv_s: 0.1
+hsv_v: 0.3
+
+# Geometric augmentation (flips only; no rotation, scaling, or shear)
+degrees: 0.0
+translate: 0.0
+scale: 0.0
+shear: 0.0
+perspective: 0.0
+flipud: 0.5
+fliplr: 0.5
+
+# Mosaic / mixup / copy-paste disabled
+mosaic: 0.0
+mixup: 0.0
+copy_paste: 0.0

@@ -1,0 +1,15 @@
+# Experiment 1 (Table 5): Image-level split on 640x640 upsampled tiles
+# Set `path` to your extracted Figshare directory:
+#   <FIGSHARE_ROOT>/Experiment_1_Image_Level/Dataset_tiled
+# Counts: train = 11,293 tiles, val = 3,000 tiles, test = 1,079 tiles (15,372 total)
+
+path: /path/to/Experiment_1_Image_Level/Dataset_tiled
+train: train/images
+val: val/images
+test: test/images
+
+nc: 3
+names:
+  0: G-B
+  1: G+B
+  2: G+C
