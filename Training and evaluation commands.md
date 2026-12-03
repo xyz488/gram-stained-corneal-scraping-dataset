@@ -1,6 +1,6 @@
 # YOLOv9-c Baseline Code for Gram-Stained Corneal Scraping Bacterial Detection
 
-This repository provides the reproducible training, evaluation, and sample-inference code for the YOLOv9-c baseline experiments reported in **Tables 5 and 6** of the manuscript (previously Tables 4 and 5 prior to adding the annotation-consistency table). A standalone quick-reference command sheet is also provided in `Training and evaluation commands.md`.
+This repository provides the reproducible training, evaluation, and sample-inference code for the YOLOv9-c baseline experiments reported in **Tables 5 and 6** of the manuscript (previously Tables 4 and 5 prior to adding the annotation-consistency table). 
 
 ## Input Image Mode (Tiles vs. Full Images)
 
